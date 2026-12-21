@@ -1,7 +1,9 @@
 export type CategoryId =
   | 'tesis-kualitatif'
   | 'kurikulum-cambridge'
+  | 'filsafat-pend-fisika'
   | 'logika-kritis'
+  | 'iq-eq'
   | 'numerasi-hitung'
   | 'bahasa-inggris'
   | 'strategi-riset';

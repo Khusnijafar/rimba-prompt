@@ -652,13 +652,105 @@ Hindari ide yang menuntut guru menyiapkan 3 rencana mengajar terpisah yang melel
       'Bagaimana cara berkomunikasi dengan siswa agar pengelompokan sementara ini tidak menimbulkan rasa minder atau pelabelan "pintar vs lambat"?',
     ],
   },
+  {
+    id: 'modul-buku-bahan-ajar-cambridge-pdf',
+    number: '10',
+    title: 'Arsitek Buku Bahan Ajar Tebal (40–150 Hal.) Merdeka × Cambridge + PDF',
+    subtitle: 'Menyusun buku bab mendalam untuk guru & siswa lengkap ilustrasi standar Cambridge hingga siap cetak PDF',
+    category: 'kurikulum-cambridge',
+    difficulty: 'Mendalam',
+    recommendedTools: ['Claude', 'Gemini', 'ChatGPT'],
+    tags: ['buku ajar', 'bahan ajar tebal', 'PDF', 'ilustrasi cambridge', 'kurikulum merdeka', 'cambridge', 'LaTeX', 'Typst'],
+    summary:
+      'Merancang dan memproduksi buku bahan ajar komprehensif setebal puluhan hingga ratusan halaman untuk satu Bab tertentu (edisi siswa + catatan guru), lengkap dengan standar ilustrasi buku Cambridge dan pipeline cetak PDF profesional.',
+    whenToUse:
+      'Gunakan ketika guru atau tim penulis ingin membangun bahan ajar berbentuk buku teks utuh (bukan modul tipis 3 halaman) dengan kedalaman setara Cambridge University Press untuk dicetak atau dibagikan sebagai PDF.',
+    variables: [
+      {
+        key: 'BAB_DAN_MAPEL',
+        label: 'Bab, Mata Pelajaran & Jenjang',
+        placeholder: 'Misal: Bab Dinamika Gerak & Hukum Newton — Fisika Fase E/F (SMA) atau IPA SMP Kelas 8',
+        example: 'Bab Gerak, Gaya, dan Hukum Newton — Fisika Fase D/E (SMP–SMA Awal)',
+      },
+      {
+        key: 'TARGET_HALAMAN',
+        label: 'Target Ketebalan Buku & Pembaca',
+        placeholder: 'Misal: 80–120 halaman A4/B5, memuat materi Siswa + Kotak Panduan Guru',
+        example: '80–100 halaman ukuran B5 (176 × 250 mm), berisi naskah utama Siswa + side-note Panduan Guru di margin',
+      },
+      {
+        key: 'GAYA_ILUSTRASI',
+        label: 'Standar Ilustrasi & Palet Buku Cambridge',
+        placeholder: 'Misal: Diagram vektor bersih (SVG/TikZ), warna slate-teal & amber, label bilingual jelas',
+        example: 'Diagram ilmiah vektor bersih (SVG/TikZ) bergaya Cambridge University Press: garis presisi, panah gaya berkode warna, palet deep-teal/amber/slate, bebas dekorasi kartun berlebihan',
+      },
+      {
+        key: 'MESIN_PDF',
+        label: 'Format Produksi PDF yang Diinginkan',
+        placeholder: 'Misal: HTML+CSS Print (@page siap Save as PDF) / Typst / LaTeX Overleaf / Pandoc',
+        example: 'HTML + CSS Print (@page A4/B5 dengan SVG ilustrasi tertanam siap ekspor PDF) atau kode LaTeX/Typst siap kompilasi',
+      },
+    ],
+    template: `Bertindaklah sebagai Senior Textbook Author (standar Cambridge University Press), Curriculum Specialist Kurikulum Merdeka, sekaligus Book Typesetter & Scientific Illustrator.
+
+SPESIFIKASI PROYEK BUKU BAHAN AJAR:
+- Bab & Mata Pelajaran: [BAB_DAN_MAPEL]
+- Target Ketebalan & Audiens: [TARGET_HALAMAN]
+- Standar Ilustrasi: [GAYA_ILUSTRASI]
+- Pipeline Output PDF: [MESIN_PDF]
+
+PRINSIP PENTING PENYUSUNAN BUKU TEBAL:
+Karena buku setebal puluhan hingga ratusan halaman tidak boleh ditulis ringkas atau terpotong dalam satu respons, kita akan bekerja dalam MODE PRODUKSI BERTAHAP (Multi-Stage Book Architecture).
+
+FASE 1 — Cetak Biru Buku & Desain Sistem (KERJAKAN INI TERLEBIH DAHULU):
+1. Arsitektur Master Buku & Peta Halaman:
+   Susun Daftar Isi rinci untuk seluruh [TARGET_HALAMAN] (mis. 6–8 Subbab Inti + Eksperimen Lab + Latihan Bertingkat + Evaluasi Bab + Lampiran Guru), lengkap dengan estimasi jumlah halaman per subbab agar kedalaman materi benar-benar merata dan substansial.
+2. Sistem Pedagogis Dual-Audience (Siswa & Guru) Ala Cambridge × Kurikulum Merdeka:
+   Tetapkan komponen visual berulang yang konsisten di setiap subbab:
+   - *Big Idea & Learning Objectives* (selaras CP Kurikulum Merdeka + Cambridge Command Words)
+   - *Before You Start* (cek prasyarat & miskonsepsi awal)
+   - *Worked Example* langkah demi langkah dengan anotasi "Mengapa langkah ini?"
+   - *Think Like a Scientist / Mathematician* (aktivitas inkuiri & investigasi nyata)
+   - *Common Misconception Alert* (kotak peringatan salah kaprah)
+   - *Teacher's Margin Note* (strategi scaffolding, diferensiasi Support/Stretch, dan kunci alur diskusi khusus guru)
+   - *Check Your Understanding & End-of-Section Challenge* (soal berjenjang AO1–AO3).
+3. Standar Ilustrasi Cambridge (Visual Specification Sheet):
+   Buat daftar 15–25 ilustrasi/diagram kunci di sepanjang buku beserta spesifikasi teknisnya: [Nomor Gambar] | [Subbab] | [Konsep yang Divisualkan] | [Elemen Label & Skala] | [Jenis Aset: SVG vektor / TikZ / Grafik Data].
+4. Template Master Layout PDF ([MESIN_PDF]):
+   Berikan kerangka kode awal (boilerplate) tata letak buku profesional lengkap dengan margin cetak, tipografi serif/sans yang nyaman dibaca, running header/footer, nomor halaman otomatis, kotak callout Cambridge, serta contoh 1 ilustrasi vektor SVG/TikZ siap render.
+
+DI AKHIR FASE 1:
+Tulis ringkas: "Cetak biru selesai. Ketik 'TULIS SUBBAB 1.1' untuk mulai menulis naskah lengkap pertama dengan kedalaman penuh tanpa diringkas, lengkap dengan kode ilustrasi dan latihan soalnya."`,
+    anatomy: [
+      {
+        element: 'Arsitektur Multi-Tahap (Anti-Ringkas)',
+        explanation:
+          'Meminta AI langsung menulis "buku 100 halaman" dalam sekali jalan pasti menghasilkan ringkasan dangkal 3 halaman. Memecah ke Cetak Biru → penulisan penuh per subbab menjamin tebal dan mutu setara buku cetak asli.',
+      },
+      {
+        element: 'Visual Specification Sheet Standar Cambridge',
+        explanation:
+          'Memaksa AI merancang ilustrasi fungsional yang mendidik (diagram vektor presisi, label jelas, panah berkode warna), bukan gambar hiasan acak.',
+      },
+      {
+        element: 'Pipeline Produksi PDF Nyata',
+        explanation:
+          'Menyediakan template cetak (@page HTML/CSS, Typst, atau LaTeX) lengkap dengan running header, kotak pedagogis, dan SVG tertanam sehingga hasil akhirnya benar-benar menjadi file PDF rapi siap cetak.',
+      },
+    ],
+    followUps: [
+      'TULIS SUBBAB 1.1 secara PENUH (target 10–14 halaman cetak) tanpa meringkas! Sertakan narasi pengantar yang memikat, 2 Worked Examples lengkap, 2 kode ilustrasi SVG/TikZ presisi standar Cambridge, kotak Misconception Alert, Teacher’s Margin Note, dan 6 soal latihan bertingkat beserta Mark Scheme.',
+      'Audit konsistensi antara Subbab 1.1 dan Subbab 1.2 yang baru kita tulis: cek keseragaman istilah bilingual, penomoran gambar/persamaan, dan apakah transisi antar-halaman sudah mengalir seperti buku Cambridge asli.',
+      'Gabungkan seluruh subbab yang telah selesai menjadi satu bundel proyek [MESIN_PDF] lengkap dengan Halaman Sampul (Cover), Daftar Isi otomatis, Daftar Gambar, Glosarium Bilingual, dan Kunci Jawaban Guru di bagian belakang, lalu berikan langkah tepat mengekspornya ke PDF cetak resolusi tinggi.',
+    ],
+  },
 
   // =========================================================================
   // EKSPEDISI III — LATIHAN LOGIKA & BERPIKIR KRITIS
   // =========================================================================
   {
     id: 'logika-deteksi-fallacy',
-    number: '10',
+    number: '11',
     title: 'Pelatih Silogisme & Deteksi Sesat Pikir (Logical Fallacies)',
     subtitle: 'Gym interaktif untuk melatih ketajaman argumen dan kepekaan terhadap manipulasi logika',
     category: 'logika-kritis',
@@ -727,7 +819,7 @@ Mulai sekarang dengan menyajikan RONDE 1 saja.`,
   },
   {
     id: 'logika-sokratik-first-principles',
-    number: '11',
+    number: '12',
     title: 'Tutor Sokratik & Bedah Masalah First Principles Thinking',
     subtitle: 'Melatih kejernihan berpikir lewat pertanyaan tajam, bukan jawaban instan',
     category: 'logika-kritis',
@@ -791,7 +883,7 @@ Mulai dari Fase 1 sekarang.`,
   },
   {
     id: 'logika-devils-advocate',
-    number: '12',
+    number: '13',
     title: 'Arena Debat Kritis & Devil’s Advocate Terkendali',
     subtitle: 'Menguji ketangguhan ide atau tesis Anda melawan argumen tandingan paling kuat',
     category: 'logika-kritis',
@@ -850,7 +942,7 @@ Sajikan langkah 1–3 dulu sekarang, lalu tunggu balasan debat saya.`,
   },
   {
     id: 'logika-teka-teki-analitis',
-    number: '13',
+    number: '14',
     title: 'Latihan Penalaran Analitis & Teka-Teki Logika Bertingkat',
     subtitle: 'Mengasah deduksi kondisional, aturan posisi, dan tabel kebenaran ala TPA/LSAT',
     category: 'logika-kritis',

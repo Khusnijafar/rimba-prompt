@@ -127,7 +127,7 @@ export const PromptCatalogSection: React.FC<PromptCatalogSectionProps> = ({
               ref={searchInputRef}
               type="search"
               className="search-input"
-              placeholder="Cari: tesis kualitatif, modul cambridge, logika, hitung cepat, IELTS..."
+              placeholder="Cari: tesis kualitatif, buku cambridge PDF, filsafat fisika S1-S3, IQ & EQ, logika, IELTS..."
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               aria-label="Cari prompt berdasarkan topik atau kata kunci"

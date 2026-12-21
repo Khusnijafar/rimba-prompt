@@ -266,7 +266,7 @@ export function App() {
                   {CATEGORIES.length}
                   <span className="hero-metric-unit">pos rute</span>
                 </div>
-                <div className="hero-metric-label">tesis, modul ajar, logika, numerasi &amp; bahasa</div>
+                <div className="hero-metric-label">tesis, buku ajar Cambridge, filsafat fisika, IQ/EQ &amp; bahasa</div>
               </div>
               <div>
                 <div className="hero-metric-value">
@@ -518,8 +518,9 @@ export function App() {
               <h2 className="footer-brand">«Rimba Prompt»</h2>
               <p className="footer-desc">
                 Pustaka terbuka dan bengkel interaktif untuk melatih keterampilan merangkai prompt
-                AI—dari riset tesis kualitatif, modul ajar Kurikulum Merdeka berbasis Cambridge,
-                hingga latihan logika, hitung-hitungan, dan bahasa Inggris.
+                AI—dari riset tesis kualitatif, modul &amp; buku ajar Kurikulum Merdeka berbasis
+                Cambridge, filsafat pendidikan fisika S1–S3, hingga latihan logika, IQ/EQ,
+                hitung-hitungan, dan bahasa Inggris.
               </p>
             </div>
 

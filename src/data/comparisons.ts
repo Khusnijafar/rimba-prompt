@@ -52,4 +52,17 @@ Aturan Sesi:
     strongResultNote:
       'Mengubah AI dari "mesin pemberi contekan" menjadi mentor pribadi yang menjaga otak Anda tetap aktif, adaptif, dan menguasai strategi berpikir yang bisa dipakai mandiri.',
   },
+  {
+    id: 'buku-cambridge-pdf',
+    label: 'Buku Ajar Cambridge (PDF)',
+    weakPrompt: 'Buatkan buku bahan ajar fisika 100 halaman lengkap dengan gambar standar Cambridge lalu jadikan PDF.',
+    weakResultNote:
+      'AI langsung kewalahan oleh batas panjang output dan hanya memberi ringkasan tipis 2–3 halaman tanpa diagram nyata, tanpa catatan guru, dan tanpa tata letak cetak PDF yang bisa dipakai.',
+    strongPrompt: `Bertindaklah sebagai Textbook Author (Cambridge University Press) & Book Typesetter.
+Mode Produksi Bertahap (Target 80–100 halaman B5, Bab Hukum Newton):
+Fase 1: Susun Cetak Biru Daftar Isi per subbab + estimasi halaman, komponen Dual-Audience (Worked Example, Misconception Alert, Teacher's Margin Note), Visual Spec Sheet 20 ilustrasi SVG/TikZ, dan template HTML+@page siap ekspor PDF.
+Tunggu perintah "TULIS SUBBAB 1.1" untuk menulis penuh tanpa meringkas.`,
+    strongResultNote:
+      'Dengan arsitektur produksi bertahap, setiap subbab tergarap mendalam 10–15 halaman lengkap dengan kode diagram vektor SVG/TikZ presisi, catatan margin guru, dan kerangka cetak PDF siap terbit.',
+  },
 ];

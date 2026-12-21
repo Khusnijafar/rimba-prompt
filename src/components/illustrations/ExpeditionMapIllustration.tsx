@@ -166,12 +166,12 @@ export const ExpeditionMapIllustration: React.FC<ExpeditionMapProps> = ({
         </text>
       </g>
 
-      {/* Expedition Route Connecting All 6 Categories */}
+      {/* Expedition Route Connecting All 8 Categories */}
       <path
-        d="M 105 112 C 155 118, 200 135, 252 122 C 302 108, 355 86, 412 115 C 455 138, 435 200, 382 222 C 325 245, 265 258, 212 268 C 172 276, 152 292, 315 316"
+        d="M 92 96 C 142 84, 182 84, 226 88 C 280 92, 324 84, 374 92 C 424 102, 464 134, 452 174 C 440 212, 374 186, 312 182 C 254 178, 205 186, 158 188 C 118 192, 134 256, 224 274 C 288 286, 342 284, 392 282"
         fill="none"
         stroke="#B65D2D"
-        strokeWidth="3.2"
+        strokeWidth="3"
         strokeDasharray="7 5"
         strokeLinecap="round"
       />
@@ -188,7 +188,7 @@ export const ExpeditionMapIllustration: React.FC<ExpeditionMapProps> = ({
         fontFamily="Cormorant Garamond, Georgia, serif"
         letterSpacing="0.04em"
       >
-        Peta Ekspedisi · 6 Pos Prompt
+        Peta Ekspedisi · 8 Pos Prompt
       </text>
 
       {/* Interactive Category Waypoints */}
@@ -227,23 +227,23 @@ export const ExpeditionMapIllustration: React.FC<ExpeditionMapProps> = ({
             <circle cx="0" cy="0" r="2.8" fill="#FAF3E2" />
 
             {/* Cartographic Pill Label */}
-            <g transform="translate(0, 22)">
+            <g transform="translate(0, 21)">
               <rect
-                x="-56"
-                y="-10"
-                width="112"
-                height="20"
-                rx="10"
-                fill={isActive ? '#1D312C' : 'rgba(250, 244, 232, 0.92)'}
+                x="-52"
+                y="-9.5"
+                width="104"
+                height="19"
+                rx="9.5"
+                fill={isActive ? '#1D312C' : 'rgba(250, 244, 232, 0.94)'}
                 stroke={isActive ? '#1D312C' : '#8A5D2E'}
                 strokeWidth="0.9"
               />
               <text
                 x="0"
-                y="3.5"
+                y="3.3"
                 textAnchor="middle"
                 fill={isActive ? '#FAF6EE' : '#2C2218'}
-                fontSize="9.5"
+                fontSize="9"
                 fontWeight="700"
                 fontFamily="Plus Jakarta Sans, sans-serif"
               >

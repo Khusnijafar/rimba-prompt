@@ -6,7 +6,7 @@ export const PROMPTS_PART_2: PromptEntry[] = [
   // =========================================================================
   {
     id: 'numerasi-mental-math',
-    number: '14',
+    number: '15',
     title: 'Pelatih Hitung Cepat & Mental Math Adaptif',
     subtitle: 'Melatih kelincahan angka, pecahan, persen, dan strategi dekomposisi mental',
     category: 'numerasi-hitung',
@@ -65,7 +65,7 @@ Mulai sekarang dengan SOAL 1 dari 10.`,
   },
   {
     id: 'numerasi-soal-cerita-polya',
-    number: '15',
+    number: '16',
     title: 'Tutor Pemecahan Soal Cerita & Numerasi (Metode Polya 4 Langkah)',
     subtitle: 'Menerjemahkan kalimat cerita menjadi model matematika tanpa langsung diberi kunci',
     category: 'numerasi-hitung',
@@ -127,7 +127,7 @@ Mulai sekarang dengan menampilkan soalnya dan ajukan pertanyaan untuk Pos 1.`,
   },
   {
     id: 'numerasi-intuisi-konsep',
-    number: '16',
+    number: '17',
     title: 'Pembongkar Konsep Matematika dari Intuisi Visual hingga Formal',
     subtitle: 'Memahami "mengapa rumus bekerja", bukan sekadar menghafal prosedur',
     category: 'numerasi-hitung',
@@ -182,7 +182,7 @@ JELASKAN KONSEP INI DALAM 5 LAPISAN PROGRESIF:
   },
   {
     id: 'numerasi-diagnosa-kesalahan',
-    number: '17',
+    number: '18',
     title: 'Diagnosa Miskonsepsi & Program Remedial Hitung Terarah',
     subtitle: 'Membedah akar kesalahan dari jawaban Anda agar tidak mengulang galat yang sama',
     category: 'numerasi-hitung',
@@ -236,7 +236,7 @@ LAKUKAN DIAGNOSA DALAM 4 BAGIAN:
   // =========================================================================
   {
     id: 'english-speaking-partner',
-    number: '18',
+    number: '19',
     title: 'Partner Percakapan Bahasa Inggris Real-Life + Koreksi Natural',
     subtitle: 'Latihan ngobrol autentik sesuai level CEFR dengan umpan balik lembut di akhir',
     category: 'bahasa-inggris',
@@ -310,7 +310,7 @@ Start the roleplay now by greeting me in character!`,
   },
   {
     id: 'english-academic-writing-coach',
-    number: '19',
+    number: '20',
     title: 'Coach Menulis Akademik & Esai Bahasa Inggris (IELTS / Jurnal)',
     subtitle: 'Meningkatkan kohesi, variasi struktur kalimat, dan ketepatan diksi ilmiah',
     category: 'bahasa-inggris',
@@ -371,7 +371,7 @@ EVALUATE AND IMPROVE MY DRAFT IN 4 STRUCTURED SECTIONS (berikan penjelasan anali
   },
   {
     id: 'english-grammar-nuance',
-    number: '20',
+    number: '21',
     title: 'Pelatih Grammar Kontekstual & Nuansa Makna Tenses',
     subtitle: 'Memahami rasa bahasa di balik perbedaan grammar, bukan menghafal rumus mati',
     category: 'bahasa-inggris',
@@ -428,7 +428,7 @@ Sajikan bagian 1–4 sekarang tanpa kunci jawaban, dan koreksi begitu saya memba
   },
   {
     id: 'english-active-vocab',
-    number: '21',
+    number: '22',
     title: 'Pembentuk Kosakata Aktif (Collocations & Academic Word List)',
     subtitle: 'Mengubah kosakata pasif menjadi ungkapan siap pakai lewat konteks & recall aktif',
     category: 'bahasa-inggris',
@@ -491,7 +491,7 @@ DESIGN A MINI VOCABULARY MASTERY SESSION:
   // =========================================================================
   {
     id: 'meta-arsitek-prompt',
-    number: '22',
+    number: '23',
     title: 'Arsitek Meta-Prompt: Mengubah Ide Mentah Menjadi Prompt Profesional',
     subtitle: 'Prompt untuk merancang prompt baru yang presisi bagi kebutuhan unik Anda',
     category: 'strategi-riset',
@@ -556,7 +556,7 @@ Mulai dari TAHAP 1 sekarang.`,
   },
   {
     id: 'strategi-matriks-literatur',
-    number: '23',
+    number: '24',
     title: 'Synthesizer Literatur & Pembanding Artikel Ilmiah (Literature Matrix)',
     subtitle: 'Memetakan teori, metode, temuan, dan celah riset dari banyak bacaan sekaligus',
     category: 'strategi-riset',
@@ -623,7 +623,7 @@ HASILKAN 4 KELUARAN:
   },
   {
     id: 'strategi-roadmap-belajar-30hari',
-    number: '24',
+    number: '25',
     title: 'Perancang Peta Belajar Mandiri 30 Hari (Deliberate Practice)',
     subtitle: 'Mengubah ambisi belajar menjadi rencana harian terukur dengan proyek mini nyata',
     category: 'strategi-riset',
